@@ -1,4 +1,4 @@
-# Clash & Sing-box 精选分流规则包（AI 专线 + Just My Socks 优化版）
+# JustMySocks Clash & Sing-box 精选分流规则包（2027 AI 专线 + VLESS-Reality 优化版）
 
 > 本仓库由 [Just My Socks 官方指南组织](https://github.com/justmysocks-guide) 维护，提供专为 **ChatGPT、Claude、Midjourney** 及现代出海网络加速优化的分流规则集，完美适配 **Clash Verge Rev、Mihomo、Sing-box 及 Shadowrocket**。
 
@@ -41,10 +41,10 @@ rules:
 - **高速线路**：标配中国电信 CN2 GIA、联通 9929、移动 CMI 与日本软银骨干网；
 - **专属福利**：结账输入官方永久循环优惠码 **`JMS9272283`** 立享 5.2% 折扣。
 
-👉 **[点击前往 Just My Socks 官方安全镜像通道选购节点](https://justmysocks.net/members/aff.php?aff=24082)**  
-👉 **[查看完整 2026 选型与配置指南（GitHub 仓库）](https://github.com/justmysocks-guide/justmysocks)** | **[网页版直达](https://justmysocks-guide.github.io/justmysocks/)**
+👉 **[点击前往 JustMySocks 官方主通道](https://justmysocks.net/members/aff.php?aff=24082)** ｜ **[国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082)**  
+👉 **[查看完整 2027 选型与配置指南（GitHub 仓库）](https://github.com/justmysocks-guide/justmysocks)** ｜ **[Clash VLESS-Reality 教程](https://justmysocks-guide.github.io/justmysocks/clash/)** ｜ **[小火箭教程](https://justmysocks-guide.github.io/justmysocks/shadowrocket/)** ｜ **[官网打不开镜像急救](https://justmysocks-guide.github.io/justmysocks/mirror/)**
 
 ---
 
 ## 📄 License
-MIT License © 2026 [justmysocks-guide](https://github.com/justmysocks-guide)
+MIT License © 2026–2027 [justmysocks-guide](https://github.com/justmysocks-guide)
