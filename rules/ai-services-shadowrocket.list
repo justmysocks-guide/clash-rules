@@ -1,0 +1,27 @@
+# AI Services Rules for Shadowrocket (Surge-style rule list)
+# ChatGPT / Claude / Midjourney / Google Gemini
+# Usage: RULE-SET,https://raw.githubusercontent.com/justmysocks-guide/clash-rules/main/rules/ai-services-shadowrocket.list,PROXY
+
+# OpenAI & ChatGPT
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN,openaicom.imgix.net
+DOMAIN-KEYWORD,openai
+
+# Anthropic & Claude
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-KEYWORD,claude
+
+# Midjourney
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,discord.com
+DOMAIN-SUFFIX,discordapp.com
+
+# Google AI / Gemini
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,bard.google.com
+DOMAIN-SUFFIX,makersuite.google.com
+DOMAIN-SUFFIX,ai.google.dev
