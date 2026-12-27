@@ -24,11 +24,26 @@ rule-providers:
     url: "https://raw.githubusercontent.com/justmysocks-guide/clash-rules/main/rules/ai-services.yaml"
     path: ./ruleset/ai-services.yaml
     interval: 86400
-
 rules:
   # 将 AI 流量路由到你低延迟、高纯净度的 JMS 节点组
   - RULE-SET,ai-services,🤖 海外 AI 专线
 ```
+
+---
+
+## 📱 手机端（Shadowrocket / 小火箭）
+
+两种用法任选：
+
+**A. 导入现成配置**：Shadowrocket → 配置 → 右上角 + → 从 URL 下载：
+`https://raw.githubusercontent.com/justmysocks-guide/clash-rules/main/shadowrocket.conf`
+下载后点选启用，首页 Global Routing 选 Config，节点选你的 JMS 订阅（AI 建议洛杉矶 s3/s4 或伦敦）。
+
+**B. 并入现有配置**：在你配置的 `[Rule]` 段靠前位置加一行：
+```
+RULE-SET,https://raw.githubusercontent.com/justmysocks-guide/clash-rules/main/rules/ai-services-shadowrocket.list,PROXY
+```
+规则清单与 Clash 版 `ai-services.yaml` 同步维护，Shadowrocket 会按配置的更新周期自动拉取。
 
 ---
 
@@ -41,10 +56,11 @@ rules:
 - **高速线路**：标配中国电信 CN2 GIA、联通 9929、移动 CMI 与日本软银骨干网；
 - **专属福利**：结账输入官方永久循环优惠码 **`JMS9272283`** 立享 5.2% 折扣。
 
-👉 **[点击前往 JustMySocks 官方主通道](https://justmysocks.net/members/aff.php?aff=24082)** ｜ **[国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082)**  
+👉 **[点击前往 JustMySocks 官方主通道](https://justmysocks.net/members/aff.php?aff=24082)** ｜ **[国内免翻镜像直达 (justmysocks6.net)](https://justmysocks6.net/members/aff.php?aff=24082)**
 👉 **[查看完整 2027 选型与配置指南（GitHub 仓库）](https://github.com/justmysocks-guide/justmysocks)** ｜ **[Clash VLESS-Reality 教程](https://justmysocks-guide.github.io/justmysocks/clash/)** ｜ **[小火箭教程](https://justmysocks-guide.github.io/justmysocks/shadowrocket/)** ｜ **[官网打不开镜像急救](https://justmysocks-guide.github.io/justmysocks/mirror/)**
 
 ---
 
 ## 📄 License
+
 MIT License © 2026–2027 [justmysocks-guide](https://github.com/justmysocks-guide)
